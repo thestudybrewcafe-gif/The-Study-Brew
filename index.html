@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Study Brew Café: a café and coworking space in Malaybalay City for students and workers. Workspaces, meeting rooms, printing, and coffee.">
+    <meta name="theme-color" content="#24201E">
+    <meta property="og:title" content="The Study Brew Café | Coworking Space in Malaybalay City">
+    <meta property="og:description" content="Workspaces, meeting rooms, printing, and coffee. Open daily, 5:00 AM – 12:00 AM.">
+    <meta property="og:image" content="assets\LOGOMAIN.jpg">
+    <title>The Study Brew Café | Coworking Space in Malaybalay City</title>
+    <link rel="icon" href="assets\LOGOMAIN.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+    <div class="ld-center">
+        <div class="ld-word" aria-label="The Study Brew">
+            <div class="ld-text ld-ghost" aria-hidden="true">The Study <span>Brew</span></div>
+            <div class="ld-text ld-fill" aria-hidden="true">The Study <span>Brew</span></div>
+        </div>
+        <p class="ld-pct">loading… <span id="ldPct">0</span> %</p>
+    </div>
+</div>
+
+<svg width="0" height="0" class="icons" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21a7 7 0 0 1 14 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14a5 5 0 0 1 5 5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+</svg>
+
+<div class="progress" id="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="#home">
+            <img class="logo" src="assets/LOGOMAIN.jpg" alt="The Study Brew Café logo" width="44" height="44">
+            <span>The Study Brew</span>
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <section id="home" class="hero">
+        <div class="hero-inner">
+            <div class="hero-text">
+                <p class="status" id="status" hidden>
+                    <span class="dot"></span>
+                    <span id="status-text"></span>
+                </p>
+                <p class="eyebrow">The Study Brew Café · Coworking Space</p>
+                <h1>The Modern Mind’s <em>Sanctuary</em></h1>
+                <p class="lead">A quiet coworking space and coffee counter.<br> Rent a seat by the hour, book a meeting room, or print what you need.</p>
+                <div class="hero-tags">
+                    <span class="tag"><svg class="ic"><use href="#i-coffee"/></svg>Free coffee · first 15 daily</span>
+                    <span class="tag"><svg class="ic"><use href="#i-pin"/></svg>Malaybalay, Bukidnon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="stats" role="list">
+        <div role="listitem"><strong>5AM–12AM</strong><span>Open every day</span></div>
+        <div role="listitem"><strong>₱40</strong><span>Per hour, workspace</span></div>
+        <div role="listitem"><strong>₱3</strong><span>Per page, B&amp;W print</span></div>
+        <div role="listitem"><strong>₱400</strong><span>6-month membership</span></div>
+    </div>
+
+    <section id="about" class="section">
+        <div class="wrap split">
+            <div class="about-text">
+                <p class="eyebrow">About The Study Brew</p>
+                <h2>More Than a Café.<br>A <em>Place Built</em> for Focus.</h2>
+                <p class="lead">The Study Brew Café is a café and coworking space made for students, teachers, and business workers who need a comfortable place to study, work, and relax.</p>
+                <p class="lead">Our purpose is to give our community a quiet, affordable, and welcoming space to focus, meet, and enjoy good coffee. Come in for a few hours between classes, a full day of remote work, or a meeting with your team. The coffee is always on.</p>
+                <div class="mini-grid">
+                    <div class="mini">
+                        <span class="ico"><svg class="ic"><use href="#i-book"/></svg></span>
+                        <h3>Study Space</h3>
+                        <p>Quiet seats for study and focused work.</p>
+                    </div>
+                    <div class="mini">
+                        <span class="ico"><svg class="ic"><use href="#i-coffee"/></svg></span>
+                        <h3>Café Counter</h3>
+                        <p>Fresh coffee to fuel your session.</p>
+                    </div>
+                    <div class="mini">
+                        <span class="ico"><svg class="ic"><use href="#i-users"/></svg></span>
+                        <h3>Meeting Rooms</h3>
+                        <p>A meeting room and a conference room.</p>
+                    </div>
+                    <div class="mini">
+                        <span class="ico"><svg class="ic"><use href="#i-printer"/></svg></span>
+                        <h3>Printing</h3>
+                        <p>Black and white or colored, per page.</p>
+                    </div>
+                </div>
+            </div>
+
+            <figure class="photo-card about-media">
+                <img src="assets/LGO2.jpg" alt="Coffee counter of The Study Brew Café" loading="lazy">
+            </figure>
+        </div>
+    </section>
+
+    <section id="services" class="section tinted">
+        <div class="wrap">
+
+            <div class="head center">
+                <p class="eyebrow">Services</p>
+                <h2>Simple <em>Hourly</em> Pricing</h2>
+                <p class="lead">No hidden fees. Pick what you need.</p>
+            </div>
+
+            <div class="svc-carousel" id="svcCarousel" role="region" aria-roledescription="carousel" aria-label="Services and prices">
+                <div class="svc-track">
+
+                    <button class="svc-btn prev" type="button" aria-label="Previous service">
+                        <svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+                    </button>
+
+                    <article class="card svc-card">
+                        <div class="svc-img">
+                            <img src="assets/OPENSPACE.jpg" alt="Regular workspace at The Study Brew Café" loading="lazy">
+                            <span class="svc-tag">Workspace</span>
+                        </div>
+                        <div class="svc-body">
+                            <h3>Regular workspace</h3>
+                            <p class="svc-rate"><strong>₱40</strong><span>per hour</span></p>
+                        </div>
+                    </article>
+
+                    <article class="card svc-card">
+                        <div class="svc-img">
+                            <img src="assets/C1.jpg" alt="Workspace with computer at The Study Brew Café" loading="lazy">
+                            <span class="svc-tag">Workspace</span>
+                        </div>
+                        <div class="svc-body">
+                            <h3>Workspace with computer</h3>
+                            <p class="svc-rate"><strong>₱40</strong><span>per hour</span></p>
+                            <p class="note">Only one computer is available for rental. Ask at the counter.</p>
+                        </div>
+                    </article>
+
+                    <article class="card svc-card">
+                        <div class="svc-img">
+                            <img src="assets/MR1.jpg" alt="Meeting room at The Study Brew Café" loading="lazy">
+                            <span class="svc-tag">Meeting rooms</span>
+                        </div>
+                        <div class="svc-body">
+                            <h3>Meeting room (3–4 people)</h3>
+                            <p class="svc-rate"><strong>₱180</strong><span>per hour</span></p>
+                        </div>
+                    </article>
+
+                    <article class="card svc-card">
+                        <div class="svc-img">
+                            <img src="assets/CF.jpg" alt="Conference room at The Study Brew Café" loading="lazy">
+                            <span class="svc-tag">Meeting rooms</span>
+                        </div>
+                        <div class="svc-body">
+                            <h3>Conference room</h3>
+                            <p class="svc-rate"><strong>₱250</strong><span>per hour</span></p>
+                        </div>
+                    </article>
+
+                    <article class="card svc-card">
+                        <div class="svc-img">
+                            <img src="assets/PRINTING.jpg" alt="Printing area of The Study Brew Café" loading="lazy">
+                            <span class="svc-tag">Printing</span>
+                        </div>
+                        <div class="svc-body">
+                            <h3>Printing</h3>
+                            <ul class="price-list">
+                                <li><span>Colored</span><strong>₱5/page</strong></li>
+                                <li><span>Black and white</span><strong>₱3/page</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <button class="svc-btn next" type="button" aria-label="Next service">
+                        <svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                    </button>
+
+                </div>
+                <div class="svc-dots" role="group" aria-label="Choose a service"></div>
+            </div>
+
+            <div class="promo-wrap">
+
+                <div class="compare">
+                    <div class="cmp-card">
+                        <span class="mono">Hourly · 16 hours</span>
+                        <strong class="big">₱640</strong>
+                        <p>₱40 × 16 hours at the workspace</p>
+                    </div>
+                    <span class="arrow"><svg class="ic"><use href="#i-down"/></svg></span>
+                    <div class="cmp-card glow">
+                        <span class="mono">All-day check-in</span>
+                        <strong class="big">₱300</strong>
+                        <p>Stay up to 16 hours</p>
+                    </div>
+                    <p class="cmp-note">That is ₱340 back in your pocket.</p>
+                </div>
+
+                <div class="promo-text">
+                    <p class="eyebrow">Promos &amp; memberships</p>
+                    <h2>Stay Longer. <em>Pay Less.</em></h2>
+                    <p class="lead">Check-ins and memberships make long days easier on your wallet.</p>
+                    <ul class="checks">
+                        <li>
+                            <span class="tick"><svg class="ic"><use href="#i-check"/></svg></span>
+                            <div>
+                                <b>Free coffee</b>
+                                <p>For the first 15 customers each day.</p>
+                                <div class="cups" aria-hidden="true"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="tick"><svg class="ic"><use href="#i-check"/></svg></span>
+                            <div>
+                                <b>Check-in, 3 hours · ₱100</b>
+                                <p>A short session for study or errands.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="tick"><svg class="ic"><use href="#i-check"/></svg></span>
+                            <div>
+                                <b>Check-in, 16 hours · ₱300</b>
+                                <p>Stay the whole day.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="tick"><svg class="ic"><use href="#i-check"/></svg></span>
+                            <div>
+                                <b>Membership, 6 months · ₱400</b>
+                                <p>For regulars. Ask staff for member perks.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="planner" class="planner">
+
+                <div class="head">
+                    <p class="eyebrow">Price planner</p>
+                    <h2>Plan Your <em>Visit</em></h2>
+                    <p class="lead">Pick a space, slide the hours, and see your price right away.</p>
+                </div>
+
+                <div class="planner-grid">
+
+                    <div class="planner-controls card">
+                        <div class="field">
+                            <span class="label" id="lbl-space">Where do you want to sit?</span>
+                            <div class="pills" role="radiogroup" aria-labelledby="lbl-space">
+                                <label class="pill">
+                                    <input type="radio" name="space" data-rate="40" checked>
+                                    <span>Workspace · ₱40/h</span>
+                                </label>
+                                <label class="pill">
+                                    <input type="radio" name="space" data-rate="180">
+                                    <span>Meeting room · ₱180/h</span>
+                                </label>
+                                <label class="pill">
+                                    <input type="radio" name="space" data-rate="250">
+                                    <span>Conference room · ₱250/h</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label class="label" for="hours">How long? <strong id="hours-out">3 hours</strong></label>
+                            <input type="range" id="hours" min="1" max="16" value="3">
+                        </div>
+                        <div class="field two">
+                            <label>B&amp;W pages (₱3 each)<input type="number" id="bw" min="0" max="500" value="0"></label>
+                            <label>Color pages (₱5 each)<input type="number" id="col" min="0" max="500" value="0"></label>
+                        </div>
+                    </div>
+
+                    <aside class="receipt" aria-live="polite">
+                        <p class="receipt-title">Your estimate</p>
+                        <ul id="lines"></ul>
+                        <p class="receipt-total">
+                            <span>Total</span>
+                            <strong id="total">₱0</strong>
+                        </p>
+                        <p class="tip" id="tip" hidden></p>
+                        <p class="fine">Estimate only. Final price is confirmed at the counter.</p>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="wrap-wide">
+
+            <div class="head center">
+                <p class="eyebrow">Gallery</p>
+                <h2>Designed for <em>Focus</em></h2>
+                <p class="lead">A warm, welcoming place where you can lose yourself in your work.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <figure>
+                    <img src="assets/R3.jpg" alt="Open workspace with wooden study booths and black chairs" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/COFFEEMAIN.jpg" alt="Coffee corner with a wooden 'coffee time' sign" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/DISPLAY.jpg" alt="Bookshelf with medical and reference books" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/LAMPS2.jpg" alt="Hanging pendant lamps beside a dark wooden door" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/TABLE.jpg" alt="Wooden table with arc-shaped lamps and black chairs" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/LOUNGE.jpg" alt="Lounge nook with a tiered platform, cushions, and round side tables" loading="lazy">
+                </figure>
+                <div class="gallery-note terracotta">Quiet corners. Strong coffee.</div>
+                <figure>
+                    <img src="assets/RANDOM.jpg" alt="Interior of The Study Brew Café" loading="lazy">
+                </figure>
+                <figure>
+                    <img src="assets/OPEN.jpg" alt="Interior of The Study Brew Café" loading="lazy">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section tinted">
+        <div class="wrap split">
+
+            <div class="visit-text">
+                <p class="eyebrow">Contact &amp; Location</p>
+                <h2>Find Us in the Heart of <em>Malaybalay</em></h2>
+                <p class="lead">Whether you need a seat for the afternoon or a room for your team, we are open every day.</p>
+                <div class="info">
+                    <span class="ico"><svg class="ic"><use href="#i-pin"/></svg></span>
+                    <div>
+                        <b><button class="map-link" type="button" data-lightbox="assets/MAP.png" data-alt="Map to The Study Brew Café, E&amp;J Villa Building, Fortich St, Malaybalay City">E&amp;J Villa Building, Purok 3, Fortich St, Barangay 2</button></b>
+                        <p>Malaybalay City, 8700 Bukidnon</p>
+                    </div>
+                </div>
+                <div class="info">
+                    <span class="ico"><svg class="ic"><use href="#i-clock"/></svg></span>
+                    <div><b>Daily, 5:00 AM – 12:00 AM</b><p>Open every day</p></div>
+                </div>
+                <div class="info">
+                    <span class="ico"><svg class="ic"><use href="#i-globe"/></svg></span>
+                    <div>
+                        <b><a href="https://www.facebook.com/profile.php?id=61593352445039" target="_blank" rel="noopener noreferrer">The Study Brew</a></b>
+                        <p>Find us on Facebook</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-card card">
+                <span class="mono">Right now in Malaybalay</span>
+                <p class="state" id="visitState">
+                    <span class="dot"></span>
+                    <span id="visitText">Checking…</span>
+                </p>
+                <strong class="clock" id="clock">--:--</strong>
+                <p class="muted">Open daily from 5:00 AM to 12:00 AM (midnight).</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p class="copy">&copy; 2026 The Study Brew Café. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
